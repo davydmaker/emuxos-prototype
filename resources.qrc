@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/views/SplashScreen.qml</file>
+        <file>qml/views/LibraryView.qml</file>
+        <file>qml/styles/Colors.qml</file>
+        <file>qml/styles/qmldir</file>
+        <file>resources/images/background.png</file>
+        <file>resources/images/logo.png</file>
+    </qresource>
+</RCC>
+
